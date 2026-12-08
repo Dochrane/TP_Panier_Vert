@@ -1,0 +1,104 @@
+commande;date;client;ville;produit;quantite;prix_unitaire;statut
+2001;04/11/2026;C006;Torcy;Oeufs bio x12;2;4,80;livrée
+2002;21/11/2026;C026;Lagny-sur-Marne;Panier solo;1;14,50;livrée
+2003;10/11/2026;C005;Noisiel;Pain au levain;1;4,20;livrée
+2004;25/11/2026;C028;Bussy-Saint-Georges;Panier fruits;1;18,00;livrée
+2005;11/11/2026;C015;CHELLES;Panier fruits;1;18,00;livrée
+2006;26/11/2026;C024;Noisiel;Oeufs bio x12;2;4,80;livrée
+2007;28/11/2026;C004;Noisiel;Panier solo;1;14,50;livrée
+2008;09/11/2026;C025;Bussy-Saint-Georges;Oeufs bio x12;1;4,80;livrée
+2009;19/11/2026;C006;Bussy-Saint-Georges;Panier famille;2;24,90;livrée
+2009;19/11/2026;C006;Bussy-Saint-Georges;Panier famille;2;24,90;livrée
+2010;14/11/2026;C032;Lagny-sur-Marne;Panier famille;1;24,90;livrée
+2011;19/11/2026;C006;;Pain au levain;1;4,20;livrée
+2012;20/11/2026;C022;Chelles;Panier solo;1;14,50;livrée
+2013;21/11/2026;C024;Bussy-Saint-Georges;Panier fruits;1;18,00;livrée
+2014;16/11/2026;C014;Chelles;Oeufs bio x12;1;4,80;annulée
+2015;09/11/2026;C039;Torcy;Panier solo;1;14,50;livrée
+2016;21/11/2026;C036;Lagny-sur-Marne;Pain au levain;1;4,20;livrée
+2017;22/11/2026;C007;Torcy;Panier solo;1;14,50;livrée
+2018;22/11/2026;C029;Lagny-sur-Marne;Panier fruits;4;18,00;livrée
+2019;14/11/2026;C023;Lagny-sur-Marne;Panier fruits;3;18,00;livrée
+2020;27/11/2026;C002;LAGNY-SUR-MARNE;Pain au levain;1;4,20;livrée
+2021;27/11/2026;C011;Lagny-sur-Marne;Panier fruits;1;18,00;livrée
+2022;09/11/2026;C038;Lagny-sur-Marne;Panier fruits;2;18,00;livrée
+2023;10/11/2026;C013;Torcy;Panier fruits;1;18,00;livrée
+2024;03/11/2026;C030;Torcy;Panier famille;2;24,90;livrée
+2025;13/11/2026;C014;Noisiel;Pain au levain;2;4,20;livrée
+2026;13/11/2026;C006;Bussy-Saint-Georges;Panier famille;;24,90;livrée
+2027;03/11/2026;C025;Bussy-Saint-Georges;Panier solo;2;14,50;livrée
+2028;05/11/2026;C040;Lagny-sur-Marne;Panier famille;2;24,90;en cours
+2029;28/11/2026;C025;Lagny-sur-Marne;Oeufs bio x12;2;4,80;livrée
+2030;19/11/2026;C033;Noisiel;Oeufs bio x12;1;4,80;livrée
+2031;04/11/2026;C030;Lagny-sur-Marne;Panier solo;2;14,50;livrée
+2032;07/11/2026;C012;Chelles;Panier famille;2;24,90;livrée
+2033;17/11/2026;C032;Torcy;Panier solo;1;14,50;annulée
+2034;17/11/2026;C004;CHELLES;Pain au levain;3;4,20;livrée
+2035;16/11/2026;C006;Lagny-sur-Marne;Panier solo;2;14,50;livrée
+2036;10/11/2026;C005;Lagny-sur-Marne;Pain au levain;4;4,20;livrée
+2037;15/11/2026;C011;Chelles;Panier famille;2;24,90;livrée
+2038;15/11/2026;C013;Chelles;Panier famille;2;24,90;livrée
+2039;07/11/2026;C006;Noisiel;Panier fruits;1;18,00;livrée
+2040;28/11/2026;C018;Noisiel;Pain au levain;1;4,20;livrée
+2041;05/11/2026;C010;Torcy;Panier solo;1;14,50;annulée
+2041;05/11/2026;C010;Torcy;Panier solo;1;14,50;annulée
+2042;06/11/2026;C033;Torcy;Pain au levain;2;4,20;livrée
+2043;09/11/2026;C012;Chelles;Oeufs bio x12;1;4,80;livrée
+2044;11/11/2026;C020;Chelles;Panier solo;1;14,50;livrée
+2045;09/11/2026;C030;Chelles;Oeufs bio x12;1;4,80;annulée
+2046;06/11/2026;C033;Lagny-sur-Marne;Oeufs bio x12;4;4,80;livrée
+2047;14/11/2026;C032;Chelles;Panier fruits;1;18,00;livrée
+2048;19/11/2026;C006;Torcy;Panier famille;1;24,90;livrée
+2049;27/11/2026;C006;Bussy-Saint-Georges;Oeufs bio x12;1;4,80;livrée
+2050;22/11/2026;C005;Bussy-Saint-Georges;Panier famille;4;24,90;livrée
+2051;21/11/2026;C026;;Panier fruits;1;18,00;livrée
+2052;12/11/2026;C036;Chelles;Pain au levain;1;4,20;annulée
+2053;28/11/2026;C017;Torcy;Oeufs bio x12;3;4,80;annulée
+2054;12/11/2026;C006;Noisiel;Pain au levain;2;4,20;annulée
+2055;01/11/2026;C028;Lagny-sur-Marne;Pain au levain;3;4,20;livrée
+2056;04/11/2026;C036;Lagny-sur-Marne;Pain au levain;1;4,20;livrée
+2057;22/11/2026;C032;Bussy-Saint-Georges;Panier famille;2;24,90;livrée
+2058;01/11/2026;C033;Torcy;Oeufs bio x12;2;4,80;livrée
+2059;12/11/2026;C024;Lagny-sur-Marne;Oeufs bio x12;3;4,80;annulée
+2060;17/11/2026;C032;Lagny-sur-Marne;Panier solo;3;14,50;livrée
+2061;14/11/2026;C002;CHELLES;Panier famille;2;24,90;livrée
+2062;23/11/2026;C013;Bussy-Saint-Georges;Pain au levain;3;4,20;livrée
+2063;13/11/2026;C025;Noisiel;Oeufs bio x12;1;4,80;livrée
+2064;02/11/2026;C011;Bussy-Saint-Georges;Panier solo;1;14,50;livrée
+2065;24/11/2026;C016;Bussy-Saint-Georges;Panier solo;1;14,50;livrée
+2066;22/11/2026;C031;Chelles;Pain au levain;2;4,20;livrée
+2067;17/11/2026;C037;Torcy;Pain au levain;3;4,20;livrée
+2067;17/11/2026;C037;Torcy;Pain au levain;3;4,20;livrée
+2068;20/11/2026;C036;Torcy;Panier solo;2;14,50;annulée
+2069;28/11/2026;C005;Bussy-Saint-Georges;Pain au levain;3;4,20;livrée
+2070;10/11/2026;C009;Noisiel;Pain au levain;1;4,20;livrée
+2071;09/11/2026;C016;Chelles;Panier solo;;14,50;livrée
+2072;27/11/2026;C013;Torcy;Panier fruits;1;18,00;en cours
+2073;29/11/2026;C026;Noisiel;Oeufs bio x12;1;4,80;livrée
+2074;11/11/2026;C039;Lagny-sur-Marne;Oeufs bio x12;2;4,80;livrée
+2075;22/11/2026;C034;Chelles;Panier fruits;2;18,00;livrée
+2076;24/11/2026;C009;CHELLES;Oeufs bio x12;2;4,80;livrée
+2077;10/11/2026;C009;Bussy-Saint-Georges;Panier solo;1;14,50;livrée
+2078;10/11/2026;C014;Torcy;Pain au levain;1;4,20;livrée
+2079;20/11/2026;C024;Torcy;Panier solo;1;14,50;livrée
+2080;23/11/2026;C009;Chelles;Pain au levain;1;4,20;livrée
+2081;17/11/2026;C040;Noisiel;Pain au levain;3;4,20;livrée
+2082;29/11/2026;C006;Noisiel;Panier fruits;3;18,00;livrée
+2083;29/11/2026;C038;Noisiel;Oeufs bio x12;1;4,80;livrée
+2084;19/11/2026;C037;Lagny-sur-Marne;Oeufs bio x12;1;4,80;livrée
+2085;20/11/2026;C026;Torcy;Pain au levain;1;4,20;livrée
+2086;24/11/2026;C026;Lagny-sur-Marne;Oeufs bio x12;2;4,80;livrée
+2087;01/11/2026;C005;Torcy;Panier famille;2;24,90;en cours
+2088;14/11/2026;C012;Bussy-Saint-Georges;Pain au levain;1;4,20;livrée
+2089;27/11/2026;C005;LAGNY-SUR-MARNE;Panier fruits;1;18,00;livrée
+2090;17/11/2026;C023;Chelles;Panier famille;3;24,90;livrée
+2091;11/11/2026;C023;Noisiel;Panier solo;3;14,50;livrée
+2092;15/11/2026;C027;Torcy;Panier fruits;1;18,00;livrée
+2093;20/11/2026;C016;Lagny-sur-Marne;Panier famille;2;24,90;livrée
+2094;11/11/2026;C034;Noisiel;Panier solo;1;14,50;livrée
+2095;07/11/2026;C004;Lagny-sur-Marne;Oeufs bio x12;2;4,80;livrée
+2096;05/11/2026;C022;Bussy-Saint-Georges;Oeufs bio x12;2;4,80;livrée
+2097;17/11/2026;C004;Chelles;Panier fruits;1;18,00;livrée
+2098;24/11/2026;C021;Chelles;Pain au levain;1;4,20;annulée
+2099;22/11/2026;C027;Bussy-Saint-Georges;Panier fruits;2;18,00;livrée
+2100;20/11/2026;C036;Lagny-sur-Marne;Oeufs bio x12;1;4,80;livrée
